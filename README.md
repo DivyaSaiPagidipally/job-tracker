@@ -30,7 +30,8 @@ application can be updated; a missing or another user's application returns
 `NOT_FOUND`. A missing local user returns `UNAUTHORIZED`.
 
 Run router tests with `npm test`; they use a mocked Prisma client and need no
-database connection.
+database connection. `npm test` also renders the signed-out home page (`app/page.test.mjs`)
+to check the `tracker@2026` footer, with Kinde and Next navigation stubbed.
 
 ## Learn More
 

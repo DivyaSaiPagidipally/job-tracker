@@ -29,6 +29,9 @@ export default async function Home() {
           </RegisterLink>
         </div>
       </main>
+      <footer className="mt-12 text-sm text-zinc-500">
+        tracker@2026
+      </footer>
     </div>
   );
 }
