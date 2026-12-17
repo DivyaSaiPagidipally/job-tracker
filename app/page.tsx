@@ -19,7 +19,33 @@ export default async function Home() {
         <p className="text-lg text-zinc-600 dark:text-zinc-400">
           Manage your job applications, track your interview process, and land your dream job securely.
         </p>
-        
+
+        <section className="flex flex-col items-center gap-4">
+          <h2 className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
+            How it works
+          </h2>
+          <ol className="list-decimal list-inside text-left space-y-3 text-zinc-900 dark:text-zinc-50">
+            <li>
+              <span className="font-medium">Add an application</span>
+              <p className="text-sm text-zinc-500 dark:text-zinc-400">
+                Save the company, role and date you applied in one place.
+              </p>
+            </li>
+            <li>
+              <span className="font-medium">Track its status</span>
+              <p className="text-sm text-zinc-500 dark:text-zinc-400">
+                Update each application as it moves from applied to interview to offer.
+              </p>
+            </li>
+            <li>
+              <span className="font-medium">Land the job</span>
+              <p className="text-sm text-zinc-500 dark:text-zinc-400">
+                See all your progress at a glance and know what to do next.
+              </p>
+            </li>
+          </ol>
+        </section>
+
         <div className="flex items-center gap-4 mt-4">
           <LoginLink className="rounded-md bg-zinc-900 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-zinc-800 transition-colors dark:bg-white dark:text-black dark:hover:bg-zinc-200">
             Sign in

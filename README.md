@@ -29,8 +29,9 @@ Status must be one of `APPLIED`, `INTERVIEW_SCHEDULED`, `INTERVIEW_DONE`,
 application can be updated; a missing or another user's application returns
 `NOT_FOUND`. A missing local user returns `UNAUTHORIZED`.
 
-Run router tests with `npm test`; they use a mocked Prisma client and need no
-database connection.
+Run tests with `npm test`: the router tests use a mocked Prisma client and the
+home page tests (`app/page.test.mjs`) mock Kinde auth, so neither needs a
+database connection or Kinde credentials.
 
 ## Learn More
 
