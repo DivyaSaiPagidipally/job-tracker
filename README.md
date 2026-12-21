@@ -2,6 +2,8 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+To start the app locally, run `npm install` and then `npm run dev`, and open http://localhost:3000.
+
 First, run the development server:
 
 ```bash
