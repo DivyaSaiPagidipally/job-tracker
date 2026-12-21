@@ -29,8 +29,13 @@ Status must be one of `APPLIED`, `INTERVIEW_SCHEDULED`, `INTERVIEW_DONE`,
 application can be updated; a missing or another user's application returns
 `NOT_FOUND`. A missing local user returns `UNAUTHORIZED`.
 
-Run router tests with `npm test`; they use a mocked Prisma client and need no
-database connection.
+Run tests with `npm test`; router tests use a mocked Prisma client and the home
+page test (`app/page.test.mjs`) stubs Kinde, so no database or auth service is
+needed.
+
+## App version
+
+The home page footer shows the app version ("Version 1.0"), set in `app/page.tsx`.
 
 ## Learn More
 
